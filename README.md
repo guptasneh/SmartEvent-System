@@ -37,7 +37,10 @@ A smart web platform that provides:
 Designed for hackathons, stadiums, and large events to enhance user experience and operational efficiency.
 
 ## 📌 Note
-** This is an MVP built for hackathon demonstration. **
+**This is an MVP built for hackathon demonstration.**
+
 Admin: admin@hack.com / admin123
+
 Participant (Leader): karan@dev.com / pass1234
+
 Participant (No Team): sid@dev.com / pass1234
